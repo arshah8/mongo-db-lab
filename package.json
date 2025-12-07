@@ -1,0 +1,21 @@
+{
+  "name": "mongo-db-lab",
+  "version": "1.0.0",
+  "description": "MongoDB CRUD and Aggregation Lab",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "init": "node scripts/initData.js",
+    "demo": "node scripts/demo.js"
+  },
+  "keywords": ["mongodb", "express", "crud", "aggregation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.0.1",
+    "mongodb": "^7.0.0",
+    "dotenv": "^16.4.1"
+  }
+}
+
